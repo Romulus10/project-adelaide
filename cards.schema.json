@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://your-game.example.com/cards.schema.json",
+  "title": "The Blood Mill — Card Database",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/card"
+  },
+  "$defs": {
+    "card": {
+      "type": "object",
+      "required": ["id", "name", "type", "cost", "text"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Unique stable slug (kebab-case)."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Display name."
+        },
+        "type": {
+          "type": "string",
+          "enum": ["creature", "spell", "enchantment", "artifact"],
+          "description": "Card type."
+        },
+        "colors": {
+          "type": "array",
+          "items": {
+            "enum": ["fury", "arcane", "void", "spirit", "blood", "colorless"]
+          },
+          "description": "Color identity (optional)."
+        },
+        "cost": {
+          "$ref": "#/$defs/cost",
+          "description": "Mana and blood cost."
+        },
+        "stance": {
+          "type": "string",
+          "enum": ["attack", "defense", "either"],
+          "description": "Creature-only stance."
+        },
+        "power": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Creature power (optional)."
+        },
+        "defense": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Creature defense (optional)."
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Effect text (Markdown)."
+        },
+        "family": {
+          "type": "string",
+          "description": "Mechanic-family tag (optional)."
+        },
+        "flags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Engine-only metadata (optional)."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": { "type": { "const": "creature" } }
+          },
+          "then": {
+            "required": ["power", "defense"],
+            "properties": {
+              "stance": { "enum": ["attack", "defense", "either"] }
+            }
+          }
+        },
+        {
+          "if": {
+            "not": { "properties": { "type": { "const": "creature" } } }
+          },
+          "then": {
+            "not": { "required": ["power", "defense"] },
+            "properties": {
+              "stance": { "enum": ["attack", "defense", "either"] }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "cost": {
+      "type": "object",
+      "required": ["mana", "blood"],
+      "properties": {
+        "mana": {
+          "type": "array",
+          "items": {
+            "enum": ["fury", "arcane", "void", "spirit"]
+          },
+          "uniqueItems": true,
+          "description": "Mana colors spent."
+        },
+        "blood": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Blood cost."
+        }
+      }
+    }
+  }
+}
