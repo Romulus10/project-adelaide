@@ -1,0 +1,445 @@
+[
+  {
+    "id": "basilisk",
+    "name": "Basilisk",
+    "type": "creature",
+    "colors": [
+      "blood"
+    ],
+    "cost": {
+      "mana": [],
+      "blood": 1
+    },
+    "stance": "attack",
+    "power": 2,
+    "defense": 2,
+    "text": "Deal 2 damage (mill 2).",
+    "family": "blood-economy"
+  },
+  {
+    "id": "grim-alchemist",
+    "name": "Grim Alchemist",
+    "type": "creature",
+    "colors": [
+      "void"
+    ],
+    "cost": {
+      "mana": [
+        "void"
+      ],
+      "blood": 0
+    },
+    "stance": "either",
+    "power": 1,
+    "defense": 0,
+    "text": "Sacrifice: +2 Blood + draw 1.",
+    "family": "blood-economy",
+    "flags": [
+      "sacrifice-triggered"
+    ]
+  },
+  {
+    "id": "blood-vines",
+    "name": "Blood Vines",
+    "type": "creature",
+    "colors": [
+      "spirit"
+    ],
+    "cost": {
+      "mana": [
+        "spirit"
+      ],
+      "blood": 0
+    },
+    "stance": "attack",
+    "power": 1,
+    "defense": 1,
+    "text": "Attack: +1 Blood + deal 1 damage.",
+    "family": "blood-economy"
+  },
+  {
+    "id": "crimson-talisman",
+    "name": "Crimson Talisman",
+    "type": "artifact",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 0
+    },
+    "text": "When you sacrifice a creature: +1 Blood.",
+    "family": "blood-economy"
+  },
+  {
+    "id": "volt-stalker",
+    "name": "Volt Stalker",
+    "type": "creature",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 0
+    },
+    "stance": "attack",
+    "power": 2,
+    "defense": 2,
+    "text": "Deal 2 damage.",
+    "family": "attack"
+  },
+  {
+    "id": "sunder",
+    "name": "Sunder",
+    "type": "creature",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 0
+    },
+    "stance": "either",
+    "power": 2,
+    "defense": 1,
+    "text": "Sacrifice any creature: deal 2 damage + mill 2.",
+    "family": "attack",
+    "flags": [
+      "sacrifice-triggered"
+    ]
+  },
+  {
+    "id": "leeching-werewolf",
+    "name": "Leeching Werewolf",
+    "type": "creature",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 0
+    },
+    "stance": "attack",
+    "power": 2,
+    "defense": 2,
+    "text": "Attack: +1 Blood + deal 2 damage.",
+    "family": "attack"
+  },
+  {
+    "id": "hollow",
+    "name": "Hollow",
+    "type": "creature",
+    "colors": [
+      "void"
+    ],
+    "cost": {
+      "mana": [
+        "void"
+      ],
+      "blood": 0
+    },
+    "stance": "attack",
+    "power": 1,
+    "defense": 1,
+    "text": "On cast: draw 1. Attack: deal 1 damage.",
+    "family": "blood-economy"
+  },
+  {
+    "id": "shield-born-golem",
+    "name": "Shield-Born Golem",
+    "type": "creature",
+    "colors": [
+      "arcane"
+    ],
+    "cost": {
+      "mana": [
+        "arcane"
+      ],
+      "blood": 0
+    },
+    "stance": "defense",
+    "power": 0,
+    "defense": 2,
+    "text": "Blocks 1 attack; on being blocked: +1 defense until end of turn.",
+    "family": "defense"
+  },
+  {
+    "id": "aegis-spider",
+    "name": "Aegis Spider",
+    "type": "creature",
+    "colors": [
+      "arcane"
+    ],
+    "cost": {
+      "mana": [
+        "arcane"
+      ],
+      "blood": 0
+    },
+    "stance": "defense",
+    "power": 1,
+    "defense": 1,
+    "text": "Blocks 1 damage; on blocking: gain 1 Blood.",
+    "family": "defense"
+  },
+  {
+    "id": "ward-of-the-ancients",
+    "name": "Ward of the Ancients",
+    "type": "creature",
+    "colors": [
+      "arcane"
+    ],
+    "cost": {
+      "mana": [
+        "arcane"
+      ],
+      "blood": 0
+    },
+    "stance": "defense",
+    "power": 0,
+    "defense": 2,
+    "text": "Blocks 1 attack; +1 defense while a card is in hand.",
+    "family": "defense"
+  },
+  {
+    "id": "everguard",
+    "name": "Everguard",
+    "type": "creature",
+    "colors": [
+      "spirit"
+    ],
+    "cost": {
+      "mana": [
+        "spirit"
+      ],
+      "blood": 0
+    },
+    "stance": "defense",
+    "power": 0,
+    "defense": 2,
+    "text": "Blocks 1 attack; on blocking: draw 1.",
+    "family": "defense"
+  },
+  {
+    "id": "the-past",
+    "name": "The Past",
+    "type": "spell",
+    "colors": [
+      "void"
+    ],
+    "cost": {
+      "mana": [
+        "void"
+      ],
+      "blood": 0
+    },
+    "text": "Reanimate: from any graveyard, put a creature onto the battlefield.",
+    "family": "graveyard-draw",
+    "flags": [
+      "reanimate"
+    ]
+  },
+  {
+    "id": "resonance",
+    "name": "Resonance",
+    "type": "spell",
+    "colors": [
+      "void"
+    ],
+    "cost": {
+      "mana": [
+        "void"
+      ],
+      "blood": 0
+    },
+    "text": "Draw 2.",
+    "family": "graveyard-draw",
+    "flags": [
+      "draw"
+    ]
+  },
+  {
+    "id": "reclamation",
+    "name": "Reclamation",
+    "type": "spell",
+    "colors": [
+      "void"
+    ],
+    "cost": {
+      "mana": [
+        "void"
+      ],
+      "blood": 0
+    },
+    "text": "Return one creature from your graveyard to your hand.",
+    "family": "graveyard-draw",
+    "flags": [
+      "reanimate"
+    ]
+  },
+  {
+    "id": "mill-the-throne",
+    "name": "Mill the Throne",
+    "type": "spell",
+    "colors": [
+      "void"
+    ],
+    "cost": {
+      "mana": [
+        "void"
+      ],
+      "blood": 0
+    },
+    "text": "Mill 3 cards from the top of the library.",
+    "family": "mill-mortality",
+    "flags": [
+      "mil"
+    ]
+  },
+  {
+    "id": "feed-the-mill",
+    "name": "Feed the Mill",
+    "type": "spell",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 0
+    },
+    "text": "Sacrifice 1 creature: opponent mills 2 + gains 1 Blood.",
+    "family": "mill-mortality",
+    "flags": [
+      "sacrifice-triggered",
+      "mil"
+    ]
+  },
+  {
+    "id": "ashfall",
+    "name": "Ashfall",
+    "type": "spell",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 0
+    },
+    "text": "Deal 2 damage (mill 2).",
+    "family": "mill-mortality"
+  },
+  {
+    "id": "devour",
+    "name": "Devour",
+    "type": "spell",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 1
+    },
+    "text": "Sacrifice a creature: deal 3 damage (mill 3) + draw 1.",
+    "family": "mill-mortality",
+    "flags": [
+      "sacrifice-triggered"
+    ]
+  },
+  {
+    "id": "blessing-of-blood",
+    "name": "Blessing of Blood",
+    "type": "spell",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 1
+    },
+    "text": "Your creatures this turn attack first; +1 damage per creature.",
+    "family": "limited-mom"
+  },
+  {
+    "id": "whisper-of-rust",
+    "name": "Whisper of Rust",
+    "type": "spell",
+    "colors": [
+      "void"
+    ],
+    "cost": {
+      "mana": [
+        "void"
+      ],
+      "blood": 0
+    },
+    "text": "Opponent's creatures: -1 defense this turn (until end of turn).",
+    "family": "limited-mom"
+  },
+  {
+    "id": "covenant-of-flame",
+    "name": "Covenant of Flame",
+    "type": "enchantment",
+    "colors": [
+      "fury"
+    ],
+    "cost": {
+      "mana": [
+        "fury"
+      ],
+      "blood": 0
+    },
+    "text": "Persist: creatures you control are unblockable.",
+    "family": "persistent-effects",
+    "flags": [
+      "persistent"
+    ]
+  },
+  {
+    "id": "taint-of-the-grave",
+    "name": "Taint of the Grave",
+    "type": "enchantment",
+    "colors": [
+      "void"
+    ],
+    "cost": {
+      "mana": [
+        "void"
+      ],
+      "blood": 0
+    },
+    "text": "Persist: attacking creature takes 1 damage each turn.",
+    "family": "persistent-effects"
+  },
+  {
+    "id": "weeping-grove",
+    "name": "Weeping Grove",
+    "type": "enchantment",
+    "colors": [
+      "spirit"
+    ],
+    "cost": {
+      "mana": [
+        "spirit"
+      ],
+      "blood": 0
+    },
+    "text": "Creatures here gain +1 Blood each (always).",
+    "family": "persistent-effects"
+  }
+]

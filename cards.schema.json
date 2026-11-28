@@ -103,7 +103,6 @@
           "items": {
             "enum": ["fury", "arcane", "void", "spirit"]
           },
-          "uniqueItems": true,
           "description": "Mana colors spent."
         },
         "blood": {
